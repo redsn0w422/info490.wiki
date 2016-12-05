@@ -42,4 +42,8 @@ This is informing you that `pip3` has also been installed, so if you want to ins
 
 You should now have Python 3 installed, along with Python 2! To prevent any weird conflicts, I also recommend you do `brew install python`, to make sure that the homebrew version of python3 doesn't conflict with the built-in version of python2 on your machine. After doing so, you can execute both versions of Python from the command line using either `python3` or `python`, and `pip3` or `pip` for installing packages. You can interact with the installed versions in exactly the same way - for example, to run a `.py` called `test.py` with Python 3, you can run `python3 test.py`.
 
+![image](https://cloud.githubusercontent.com/assets/3170794/20891595/d832802e-bad0-11e6-8232-476cc89243c5.png)
+
+Note: homebrew is a really powerful package manager. To learn more about all the different things you can do, I recommend reading more on their [website](http://brew.sh/).
+
 
