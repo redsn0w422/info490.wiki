@@ -18,3 +18,5 @@ Now, it may not matter for calls to `print`, but if you are trying to run any cl
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
+After that, 
+
